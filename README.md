@@ -32,6 +32,9 @@ Cosas que se pueden hacer en el juego:
 | Activar/desactivar bloom | `B` |
 | Reiniciar al terminar | `Enter` |
 
+### Demo
+[Vídeo](demo.mp4)
+
 ## Estructura del proyecto
 
 ```
